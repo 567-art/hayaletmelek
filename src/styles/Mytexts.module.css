@@ -1,0 +1,43 @@
+.body, .slug{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    gap: 10px;
+}
+
+.body ul li{
+    all: unset;
+    border: 1px solid #aaa;
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.body ul{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.home{
+    font-weight: bold;
+    color: green;
+}
+
+
+.slug h1{
+    color: orange;
+
+}
+
+.slug div{
+    color: rgb(0, 0, 0);
+
+    p{
+        text-align: justify;
+    }
+}
+
